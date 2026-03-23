@@ -1,13 +1,15 @@
 ### 🚀 Project Overview
 * [[🏠 Home|Home]]
 
-### 🛠 Modules
+### 🛠 Core Modules
 * [[💬 Chat & Notification|Chat-and-Notification]]
 * [[👤 User Management|User-Management]]
 * [[📇 Portfolio Service|Portfolio-Service]]
 * [[🏢 Company Service|Company-Service]]
-* [[🧩 Section Service|Section]]
 * [[👪 Community]]
+---
+### Sub Modules
+* [[🧩 Section Service|Section]]
 ---
 ### Infrastructure
 * [[⚙️ Configuration|Configuration]]
