@@ -2,11 +2,11 @@
 * [[🏠 Home|Home]]
 
 ### 🛠 Core Modules
-* [[💬 Chat & Notification|💬 Chat-and-Notification]]
+* [[💬 Chat & Notification|Chat-and-Notification]]
 * [[👤 User Management|User-Management]]
 * [[📇 Portfolio Service|Portfolio-Service]]
 * [[🏢 Company Service|Company-Service]]
-* [[👪 Community]]
+* [[👪 Community| Community]]
 ---
 ### Sub Modules
 * [[🧩 Section Service|Section]]
