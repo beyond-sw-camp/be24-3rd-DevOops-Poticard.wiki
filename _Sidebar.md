@@ -10,7 +10,7 @@
 ---
 ### Infrastructure
 * [[Configuration|Configuration]]
-* [[Common Modules|Common]]
+* [[Common Modules|Common Modules]]
 ---
 ### 🔌 External Resources
 * [📜 Swagger API Docs](http://api.poticard.kro.kr/swagger-ui/index.html)
