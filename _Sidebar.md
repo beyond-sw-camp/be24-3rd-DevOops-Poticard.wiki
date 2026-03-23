@@ -7,6 +7,9 @@
 * [[📇 Portfolio Service|Portfolio-Service]]
 * **[[🏢 Company Service|Company-Service]]**
 ---
+### Sub Modules
+* [[Section Service|Section]]
+---
 ### 🔌 External Resources
 * [📜 Swagger API Docs](http://api.poticard.kro.kr/swagger-ui/index.html)
 * [🎨 System ERD (Lucidchart)](https://lucid.app/...)
