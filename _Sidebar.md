@@ -5,8 +5,9 @@
 * [[💬 Chat & Notification|Chat-and-Notification]]
 * [[👤 User Management|User-Management]]
 * [[📇 Portfolio Service|Portfolio-Service]]
-* **[[🏢 Company Service|Company-Service]]**
+* [[🏢 Company Service|Company-Service]]
 * [[🧩 Section Service|Section]]
+* [[👪 Community]]
 ---
 ### Infrastructure
 * [[⚙️ Configuration|Configuration]]
