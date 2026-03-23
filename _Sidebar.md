@@ -9,7 +9,7 @@
 * [[Section Service|Section]]
 ---
 ### Infrastructure
-* [[Configurations|Configurations]]
+* [[Configuration|Configuration]]
 ---
 ### 🔌 External Resources
 * [📜 Swagger API Docs](http://api.poticard.kro.kr/swagger-ui/index.html)
