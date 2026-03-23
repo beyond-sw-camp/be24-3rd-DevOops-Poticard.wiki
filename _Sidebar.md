@@ -1,7 +1,7 @@
 ### 🚀 Project Overview
 * [[🏠 Home|Home]]
 
-### 🛠 Core Modules
+### 🛠 Modules
 * [[💬 Chat & Notification|Chat-and-Notification]]
 * [[👤 User Management|User-Management]]
 * [[📇 Portfolio Service|Portfolio-Service]]
