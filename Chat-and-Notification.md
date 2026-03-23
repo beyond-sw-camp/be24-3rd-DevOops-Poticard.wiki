@@ -24,16 +24,34 @@ Poticard의 실시간 소통 인프라는 **WebSocket(STOMP)**을 통한 저지�
 
 ---
 
-## 2. 하이브리드 알림 시스템 (SSE & Web Push)
+## 2. 실시간 화상 채팅 및 미디어 공유 (WebRTC)
+
+Poticard는 텍스트를 넘어선 대면 소통을 위해 **WebRTC** 표준을 활용한 저지연 화상 채팅 기능을 제공합니다.
+
+### **2.1 하이브리드 시그널링 (Signaling over STOMP)**
+별도의 시그널링 서버를 구축하는 대신, 기존의 **STOMP 브로커**를 시그널링 채널로 재활용합니다.
+* **엔드포인트**: `/pub/{roomIdx}/webrtc`
+* **교환 데이터**: Peer 간 연결 수립을 위한 **SDP(Offer/Answer)** 및 **ICE Candidates** 정보를 JSON 형태로 교환합니다.
+
+### **2.2 미디어 스트림 제어 (`VideoChat.vue`)**
+* **멀티 스트림**: `getUserMedia`를 통한 카메라/마이크 제어와 `getDisplayMedia`를 통한 **실시간 화면 공유**를 지원합니다.
+* **유연한 UI**: 
+    * 로컬 영상을 확대/축소할 수 있는 **PIP(Picture-in-Picture)** 인터페이스를 제공합니다.
+    * 화상 대화 중 상대방의 `partnerInfo`(프로필, 커리어)를 실시간으로 노출합니다.
+* **자원 최적화**: 컴포넌트 해제 시 미디어 트랙을 정지하고 PeerConnection을 명시적으로 종료하여 리소스 누수를 방지합니다.
+
+---
+
+## 3. 하이브리드 알림 시스템 (SSE & Web Push)
 
 사용자가 앱을 보고 있지 않거나 채팅방 밖에 있을 때 메시지를 놓치지 않도록 이중 알림 구조를 채택합니다.
 
-### **2.1 SSE (Server-Sent Events)**
+### **3.1 SSE (Server-Sent Events)**
 * **용도**: 웹소켓보다 가벼운 실시간 이벤트 전달 통로 (예: 새로운 채팅방 생성 알림, 읽음 확인 등).
 * **연결 관리**: `ConcurrentHashMap`을 사용하여 유저별 `SseEmitter`를 관리하며, 타임아웃 발생 시 안전하게 맵에서 제거하여 자원을 회수합니다.
 * **안정성**: 최초 연결 시 503 Service Unavailable 에러를 방지하기 위해 더미 `connect` 이벤트를 발송합니다.
 
-### **2.2 Web Push (VAPID)**
+### **3.2 Web Push (VAPID)**
 * **용도**: 브라우저가 닫혀 있거나 백그라운드 상태일 때 OS 레벨의 푸시 알림 전송.
 * **보안**: VAPID 공인 키 암호화 방식을 사용하여 `p256dh`, `auth` 키를 통해 수신자 기기를 식별합니다.
 
