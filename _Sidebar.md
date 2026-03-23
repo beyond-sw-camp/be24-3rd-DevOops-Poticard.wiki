@@ -2,10 +2,10 @@
 * [[🏠 Home|Home]]
 
 ### 🛠 Core Modules
-* **[[💬 Chat & Notification|Chat-and-Notification]]**
+* [[💬 Chat & Notification|Chat-and-Notification]]
 * [[👤 User Management|User-Management]]
 * [[📇 Portfolio Service|Portfolio-Service]]
-
+* **[[🏢 Company Service|Company-Service]]**
 ---
 ### 🔌 External Resources
 * [📜 Swagger API Docs](http://api.poticard.kro.kr/swagger-ui/index.html)
