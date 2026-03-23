@@ -6,14 +6,19 @@
 * [[👤 User Management|User-Management]]
 * [[📇 Portfolio Service|Portfolio-Service]]
 * [[🏢 Company Service|Company-Service]]
-* [[👪 Community| Community]]
+* [[👪 Community|Community]]
+* [[🪪 Namecard|Namecard]]
+* [[💳 Plans|Plans]]
 ---
-### Sub Modules
+### 🧩 Sub Modules
 * [[🧩 Section Service|Section]]
+* [[☁️ Upload|Upload]]
+* [[🛒 Orders|Orders]]
 ---
 ### Infrastructure
 * [[⚙️ Configuration|Configuration]]
 * [[📦 Common Modules|Common Modules]]
+* [[🛠️ Utils|Utils]]
 ---
 ### 🔌 External Resources
 * [📜 Swagger API Docs](http://api.poticard.kro.kr/swagger-ui/index.html)
