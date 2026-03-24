@@ -21,20 +21,6 @@
 
 ---
 
-## 🏗 보안 및 실시간 통신망
-
-### 🔐 보안 및 인증 아키텍처 (Security & Auth)
-* **JWT 기반 인증**: 로그인 성공 시 엑세스 토큰(`ATOKEN`)을 HttpOnly Cookie로 발급하여 클라이언트 측의 보안 위협(XSS)을 방지합니다.
-* **OAuth2 소셜 로그인**: 구글 및 카카오 로그인을 지원하며, `OAuth2AuthorizationRequestRepository`를 커스텀하여 인증 요청 정보를 AES256으로 암호화해 쿠키에 임시 저장합니다.
-* **이메일 인증**: 로컬 회원가입 시 JavaMailSender를 통해 이메일 인증 링크(UUID 방식)를 발송하여 계정을 활성화(`enable=true`)합니다.
-
-### 📡 실시간 통신 파이프라인 (Real-time Communication)
-* **WebSocket & STOMP**: `/ws` 엔드포인트를 통해 연결하며, `JwtHandshakeInterceptor`를 통해 소켓 연결 시점에도 JWT 유효성을 검증합니다.
-* **SSE (Server-Sent Events)**: 클라이언트가 채팅방에 접속해 있지 않을 때도 실시간 알림을 받을 수 있도록 `/sse/subscribe` 엔드포인트를 제공합니다.
-* **WebPush**: 브라우저 백그라운드 상태에서도 알림을 수신할 수 있도록 VAPID 키 기반의 WebPush(`nl.martijndwars.webpush`)를 구현했습니다.
-
----
-
 ## 🛠 핵심 도메인 및 서비스 명세
 
 Poticard 프로젝트의 핵심 비즈니스 로직을 담당하는 주요 도메인 서비스입니다. 각 도메인은 독립적인 역할을 수행하며, 유기적으로 연결되어 통합된 플랫폼 경험을 제공합니다.
