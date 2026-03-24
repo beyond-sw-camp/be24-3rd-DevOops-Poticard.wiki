@@ -1,4 +1,4 @@
-# 🏠 Welcome to the Poticard Project Wiki
+# 🗂️ Poticard Wiki
 
 환영합니다! 이 문서는 **Poticard** 프로젝트의 전체 아키텍처와 주요 모듈에 대한 가이드를 제공하는 공식 위키입니다. 아래의 각 섹션을 통해 도메인 중심 설계(DDD)를 기반으로 나뉜 서비스들의 역할과 책임을 확인할 수 있습니다.
 
