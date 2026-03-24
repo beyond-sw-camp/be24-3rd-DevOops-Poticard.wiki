@@ -3,6 +3,10 @@
 환영합니다! 본 위키는 Poticard (포티카드) 프로젝트의 백엔드 시스템 아키텍처, 기술 스택, 핵심 도메인 모델 및 기능 명세에 대한 상세한 가이드를 제공합니다.
 
 ---
+## 🛠 시스템 아키텍처
+<img width="668" height="545" alt="시스템 아키텍처 drawio" src="https://github.com/user-attachments/assets/eeb9a8cd-cc44-42ed-aaaa-fc0835bd06f2" />
+
+
 ## 💻 기술 스택 (Tech Stack)
 
 * **Language & Framework**: Java 17+, Spring Boot 3.x
