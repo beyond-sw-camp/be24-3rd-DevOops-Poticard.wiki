@@ -6,7 +6,7 @@
 ## 🛠 시스템 아키텍처
 <img width="668" height="545" alt="시스템 아키텍처 drawio" src="https://github.com/user-attachments/assets/eeb9a8cd-cc44-42ed-aaaa-fc0835bd06f2" />
 
-
+---
 ## 💻 기술 스택 (Tech Stack)
 
 * **Language & Framework**: Java 17+, Spring Boot 3.x
