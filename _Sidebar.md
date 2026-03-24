@@ -3,7 +3,7 @@
 * [🏠 Home (위키 홈)](Home)
 
 ---
-### 🏗 시스템 아키텍처
+### 🏗 보안 및 실시간 통신망
 * [🔐 보안 및 인증 (Security)](#-보안-및-인증-아키텍처-security--auth)
 * [📡 실시간 통신 (Real-time)](#-실시간-통신-파이프라인-real-time-communication)
 ---
