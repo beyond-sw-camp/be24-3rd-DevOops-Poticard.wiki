@@ -3,6 +3,19 @@
 환영합니다! 본 위키는 Poticard (포티카드) 프로젝트의 백엔드 시스템 아키텍처, 기술 스택, 핵심 도메인 모델 및 기능 명세에 대한 상세한 가이드를 제공합니다.
 
 ---
+## 💻 기술 스택 (Tech Stack)
+
+* **Language & Framework**: Java 17+, Spring Boot 3.x
+* **Database**: MariaDB, Spring Data JPA, Hibernate
+* **Security & Auth**: Spring Security, JWT, OAuth2 (Google, Kakao)
+* **Real-time & Messaging**: WebSocket (STOMP), Server-Sent Events (SSE), WebPush
+* **Cloud & Storage**: AWS S3
+* **External API**: 
+  * **결제**: PortOne API
+  * **AI**: Google Gemini API
+* **Monitoring & Tracing**: Prometheus, Grafana, OTLP (Jaeger)
+
+---
 
 ## 🏗 보안 및 실시간 통신망
 
