@@ -3,12 +3,9 @@
 * [🏠 Home (위키 홈)](Home)
 
 ---
-
-### 🏗 아키텍처 및 인프라
+### 🏗 시스템 아키텍처
 * [🔐 보안 및 인증 (Security)](#-보안-및-인증-아키텍처-security--auth)
 * [📡 실시간 통신 (Real-time)](#-실시간-통신-파이프라인-real-time-communication)
-* [🛠 인프라 설정 (Infrastructure)](#-인프라-및-설정-infrastructure)
-
 ---
 
 ### 📦 핵심 도메인 명세
@@ -21,6 +18,8 @@
 * [💳 Plans (구독 및 결제)](#-7-plans-요금제-및-프리미엄-구독)
 
 ---
+### 🛠 인프라 및 리소스
+* [⚙️ 인프라 설정 (Infrastructure)](#-인프라-및-설정-infrastructure)
 
 ### 🔌 External Links
 * [📜 Swagger API Docs](http://api.poticard.kro.kr/swagger-ui/index.html)
