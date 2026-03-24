@@ -45,7 +45,8 @@ Poticard 프로젝트의 핵심 비즈니스 로직을 담당하는 주요 도�
 * **자동 키워드 추출**: 작성된 본문을 AI가 분석하여 사용된 프레임워크나 데이터베이스 등의 핵심 기술 스택을 자동으로 추출하고 태깅합니다.
 * **✨ AI 스마트 어시스턴트 (PRO 전용)**:
   * **AI 첨삭**: Google Gemini API를 연동하여 사용자가 작성한 문장을 더욱 전문적이고 매끄러운 실무 언어로 교정해 줍니다.
-[(상세 보기)](https://github.com/beyond-sw-camp/be24-3rd-DevOops-Poticard/wiki/Portfolio)
+
+[(내용 상세 보기)](https://github.com/beyond-sw-camp/be24-3rd-DevOops-Poticard/wiki/Portfolio)
 
 ### 🏢 4. Company (기업 채용 및 구인구직)
 > **기업과 인재를 연결해 주는 맞춤형 채용 파이프라인입니다.**
