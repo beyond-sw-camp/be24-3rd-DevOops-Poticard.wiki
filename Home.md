@@ -103,8 +103,6 @@ Poticard 프로젝트의 핵심 비즈니스 로직을 담당하는 주요 도�
 ### 📜 Swagger API Docs
 실시간 REST API 테스트 및 엔드포인트 명세를 확인할 수 있는 공식 API 문서입니다. ( [API 문서 바로가기](http://api.poticard.kro.kr/swagger-ui/index.html) )
 
-### 🎨 System ERD
-데이터베이스의 테이블 구조 및 엔티티 간의 관계(연관관계)를 시각화한 다이어그램입니다. ( [Lucidchart 바로가기](https://lucid.app/...) )
 
 ---
 *Last Updated: 2026-03-23*
