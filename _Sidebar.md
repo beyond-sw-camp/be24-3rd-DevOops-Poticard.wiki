@@ -18,8 +18,10 @@
 * [💳 Plans (구독 및 결제)](#-7-plans-요금제-및-프리미엄-구독)
 
 ---
-### 🛠 인프라 및 리소스
+### 🛠 인프라 설정
 * [⚙️ 인프라 설정 (Infrastructure)](#-인프라-및-설정-infrastructure)
+
+---
 
 ### 🔌 External Links
 * [📜 Swagger API Docs](http://api.poticard.kro.kr/swagger-ui/index.html)
