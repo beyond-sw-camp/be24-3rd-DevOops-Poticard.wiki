@@ -83,10 +83,7 @@ Poticard 프로젝트의 핵심 비즈니스 로직을 담당하는 주요 도�
 
 ---
 
-## 🔌 External Resources
-개발 및 협업을 위한 외부 리소스입니다.
-
-### 📜 Swagger API Docs
+## 📜 Swagger API Docs
 실시간 REST API 테스트 및 엔드포인트 명세를 확인할 수 있는 공식 API 문서입니다. ( [API 문서 바로가기](http://api.poticard.kro.kr/swagger-ui/index.html) )
 
 
