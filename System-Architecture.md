@@ -1,7 +1,6 @@
-
-![System-Architecture](https://github.com/user-attachments/assets/fd3923bd-b6b6-4bad-b375-97c380dfdcbd)
-
-
+<p align="center">
+    ![System-Architecture](https://github.com/user-attachments/assets/fd3923bd-b6b6-4bad-b375-97c380dfdcbd)
+</p>
 ---
 
 # 🏗️ System Architecture Overview
