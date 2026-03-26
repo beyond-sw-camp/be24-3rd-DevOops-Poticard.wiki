@@ -18,7 +18,7 @@
 ## 🔍 Case 1. 채팅방 목록 조회
 > **핵심 이슈**: 목록 조회 시 방마다 안 읽은 메시지를 카운트하는 과정에서 N+1 문제 발생 및 전체 데이터 로드로 인한 시스템 부하.
 
-<details>
+<details open>
 <summary>📂 테스트 상세 결과 및 지표 보기</summary>
 
 ### 1. 부하 테스트 설정
@@ -126,7 +126,7 @@ private List<ChatMessage> messages;
 ## 🔍 Case 2. 메시지 이력 조회
 > **핵심 이슈**: 특정 채팅방의 메시지 전체(약 50개+) 로드로 인한 메모리 과부하 및 응답 지연 발생. Vuser 증가 시 내부 타임아웃 징후 포착.
 
-<details>
+<details open>
 <summary>📂 Case 2 상세 결과 및 최적화 코드 보기</summary>
 
 ### 1. 부하 테스트 설정
