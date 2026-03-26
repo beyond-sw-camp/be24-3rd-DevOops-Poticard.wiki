@@ -13,7 +13,7 @@
 
 ---
 
-### 🔍 핵심 워크플로우
+## 🔍 핵심 워크플로우
 
 * **Security-First**: 모든 사용자 요청은 **HTTPS**를 통해 전달되며, **Spring Security**를 거쳐 API 보안이 강화됩니다.
 * **Observability**: **Prometheus**와 **Jaeger**를 통해 시스템 메트릭과 서버 간 트랜잭션을 추적하며, **Grafana** 대시보드에서 실시간 모니터링을 수행합니다.
