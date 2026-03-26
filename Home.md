@@ -62,7 +62,7 @@ Poticard 프로젝트의 핵심 비즈니스 로직을 담당하는 주요 도�
 * **문제 해결 트래킹**: Q&A 게시글의 경우 유효한 답변이 달리면 해결 완료 상태로 전환하여 정보의 품질을 높입니다.
 * **인기글 시스템**: 좋아요 수, 댓글 수, 조회수 등의 인터랙션 지표를 종합하여 실시간 랭킹 및 인기글을 제공합니다.
 
-### 💬 6. Chat (실시간 채팅 및 화상 통화)(https://github.com/beyond-sw-camp/be24-3rd-DevOops-Poticard/wiki/Chat-and-Notification)
+### [💬 6. Chat (실시간 채팅 및 화상 통화)](https://github.com/beyond-sw-camp/be24-3rd-DevOops-Poticard/wiki/Chat-and-Notification)
 > **유저 간, 혹은 지원자와 기업 간의 원활한 커뮤니케이션을 위한 실시간 통신 도메인입니다.**
 
 * **실시간 텍스트 채팅**: WebSocket과 STOMP 프로토콜을 활용하여 지연 없는 1:1 채팅을 구현했습니다.
