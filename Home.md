@@ -13,7 +13,7 @@
 ---
 
 ### 2. 📑 핵심 도메인 모델 및 기능 명세
-서비스를 구성하는 7가지 핵심 도메인의 상세 설계 및 API 활용 방안입니다.
+> 서비스를 구성하는 7가지 핵심 도메인의 상세 설계 및 API 활용 방안입니다.
 
 * 👤 **[User Management](https://github.com/beyond-sw-camp/be24-3rd-DevOops-Poticard/wiki/User-Management)**
   - OAuth2 인증, 권한 분리(User/Company), 프로필 관리
