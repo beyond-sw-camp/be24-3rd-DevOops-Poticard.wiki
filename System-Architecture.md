@@ -7,7 +7,7 @@
 
 ---
 
-# 🏗️ System Architecture Overview
+## 🏗️ 시스템 아키텍처 개요
 
 본 프로젝트는 OCI(Oracle Cloud Infrastructure)를 기반으로 구축되었으며, 안정적인 서비스 제공과 모니터링 체계를 갖춘 계층형 아키텍처(Layered Architecture)**를 지향합니다.
 
