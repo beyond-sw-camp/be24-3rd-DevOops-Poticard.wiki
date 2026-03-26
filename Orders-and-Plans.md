@@ -1,7 +1,6 @@
 <html><body>
 <!--StartFragment-->
 
-<hr data-path-to-node="1">
 <h1 data-path-to-node="2">🛒 Orders (결제 및 구독 관리)</h1>
 
 <p data-path-to-node="3">Poticard 서비스의 결제 내역 검증 및 PRO 요금제 구독 상태를 관리하는 도메인입니다. 외부 결제 서비스(PortOne) API와 연동하여 안전한 결제 처리를 수행합니다.</p>
