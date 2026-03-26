@@ -47,27 +47,27 @@
 
 #### A. nGrinder 테스트 결과 (TPS/MTT 비교)
 * **[개선 전]**: MTT 8.3s, TPS 14.4
-  * ![nGrinder_Case1_Legacy](image_13.png)
+  * ![nGrinder_Case1_Legacy](https://github.com/user-attachments/assets/e6375f32-4b5c-4026-b597-aa5d072a15b6)
 * **[1차 개선]**: MTT 3.2s, TPS 37.0
-  * ![nGrinder_Case1_1st](image_16.png)
+  * ![nGrinder_Case1_1st](https://github.com/user-attachments/assets/006dc7dc-1d16-441a-ad5f-78d70184ef0d)
 * **[2차 개선]**: MTT 2.0s, TPS 58.1
-  * ![nGrinder_Case1_2nd](image_19.png)
+  * ![nGrinder_Case1_2nd](https://github.com/user-attachments/assets/9e7fffc9-a5fa-4006-982d-d95d885b7a71)
 
 #### B. Jaeger Trace 분석 (Spans 감소 확인)
 * **[개선 전]**: 252 Spans, 7.75s 지연
-  * ![Jaeger_Case1_Legacy](image_14.png)
+  * ![Jaeger_Case1_Legacy](https://github.com/user-attachments/assets/bad7f345-b681-44d1-b2d6-692f97b70849)
 * **[1차 개선]**: 96 Spans, 3.05s 지연
-  * ![Jaeger_Case1_1st](image_17.png)
+  * ![Jaeger_Case1_1st](https://github.com/user-attachments/assets/e7a42daa-e89e-449d-9acc-8b54ca031dbd)
 * **[2차 개선]**: 52 Spans, 1.62s 지연
-  * ![Jaeger_Case1_2nd](image_20.png)
+  * ![Jaeger_Case1_2nd](https://github.com/user-attachments/assets/37fe6e16-79f1-44da-9796-b4cc56130183)
 
 #### C. Monitoring (CPU 사용량 현황)
 * **[개선 전]**: CPU Usage Peak 확인 (81.9%)
-  * ![Grafana_Case1_Legacy](image_12.png)
+  * ![Grafana_Case1_Legacy](https://github.com/user-attachments/assets/2a82b018-6a40-47e0-b57a-b19bfc4222d5)
 * **[1차 개선]**: 지속적인 CPU 포화 상태 (Mean 77.1%)
-  * ![Grafana_Case1_1st](image_15.png)
+  * ![Grafana_Case1_1st](https://github.com/user-attachments/assets/1a35503d-fcb4-4db7-b372-f181403f91ae)
 * **[2차 개선]**: TPS 증가에 따른 효율적 CPU 사용 (Mean 74.8%)
-  * ![Grafana_Case1_2nd](image_18.png)
+  * ![Grafana_Case1_2nd](https://github.com/user-attachments/assets/2aad44aa-6400-48be-9579-c90cbe62e5a6)
 
 </details>
 
