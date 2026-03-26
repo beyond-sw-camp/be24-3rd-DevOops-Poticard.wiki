@@ -26,25 +26,48 @@
 * **Duration**: 5 min
 
 ### 2. 단계별 개선 결과
-| 지표 | 개선 전 (Legacy) | 1차 개선 (Paging) | 2차 개선 (EntityGraph) |
+보내주신 스크린샷의 실제 수치를 반영한 결과표입니다.
+
+| 지표 | 개선 전 (Legacy) | 1차 개선 (Slice 처리) | 2차 개선 (EntityGraph) |
 | :--- | :---: | :---: | :---: |
-| **nGrinder TPS** | **13.3** | **약 45.0** | **약 72.0** |
-| **MTT (Avg Time)** | **8,224 ms** | **약 1,500 ms** | **617.73 ms** |
-| **Jaeger Spans** | 250+ | 50+ | **2 (Optimized)** |
-| **System Status** | CPU 95% 이상 | CPU 70% 대 | CPU 50% 대 안정 |
+| **nGrinder TPS** | **14.4** | **37.0** | **58.1** |
+| **MTT (Avg Time)** | **8,301.4 ms** | **3,247.1 ms** | **2,064.7 ms** |
+| **Jaeger Spans** | **252** | **96** | **52 (Optimized)** |
+| **Jaeger Avg Time** | **7.75s** (대기 포함) | **3.05s** (대기 포함) | **1.62s** (대기 포함) |
+| **CPU (System)** | 81.9% (Mean 78.2%) | 77.1% (Mean) | 74.8% (Mean) |
+
+> **CPU 지표 분석**: 모든 단계에서 System CPU 사용량이 70~80% 대의 포화 상태를 보임. 이는 개선 전 N+1 쿼리 처리로 인한 CPU 부하가, 개선 후에는 늘어난 TPS(처리량)를 감당하기 위한 효율적인 자원 소모로 전환되었음을 의미함.
 
 ### 3. 기술적 분석
-* **개선 전**: 모든 채팅방 정보를 메모리에 올려 처리하려다 보니 Vuser 120 수준에서 서버 마비(응답 8초 초과).
-* **1차 개선 (Paging)**: `Pageable`을 적용하여 한 번에 처리하는 데이터 양을 제한, DB I/O 부하를 분산함.
-* **2차 개선 (@EntityGraph)**: JPA의 Fetch Join을 활용해 연관된 엔티티를 단일 쿼리로 조회. Jaeger 분석 결과 Span 수가 2개로 줄어들며 쿼리 효율 극대화.
+* **개선 전**: 모든 채팅방 정보를 메모리에 로드 후 카운트 로직 수행. nGrinder 상에서 8초 이상의 심각한 지연 발생. Jaeger 분석 결과 요청당 252개의 Span이 발생하며 N+1 쿼리 병목 확인.
+* **1차 개선 (Slice 처리)**: `Slice` 페이징을 적용하여 한 번에 처리하는 데이터 양을 제한. MTT가 8초에서 3.2초로 대폭 단축되었으며, Span 수도 96개로 줄어듦.
+* **2차 개선 (@EntityGraph)**: JPA의 `@EntityGraph`를 활용해 연관된 엔티티를 한 번에 조회. TPS가 개선 전 대비 약 4배 향상(14.4 -> 58.1)되었으며, Span 수도 52개로 최적화되어 쿼리 효율 극대화.
 
-### 🖼️ 관련 지표 스크린샷
-* **nGrinder (개선 전/후 TPS 비교)**
-    * ![nGrinder_Case1_Legacy](이미지_링크_넣기)
-* **Jaeger (Trace 분석)**
-    * ![Jaeger_Case1_Trace](이미지_링크_넣기)
-* **Monitoring (CPU/Heap)**
-    * ![Grafana_Case1_Metrics](이미지_링크_넣기)
+### 🖼️ 관련 지표 스크린샷 (1번 사항)
+
+#### A. nGrinder 테스트 결과 (TPS/MTT 비교)
+* **[개선 전]**: MTT 8.3s, TPS 14.4
+  * ![nGrinder_Case1_Legacy](image_13.png)
+* **[1차 개선]**: MTT 3.2s, TPS 37.0
+  * ![nGrinder_Case1_1st](image_16.png)
+* **[2차 개선]**: MTT 2.0s, TPS 58.1
+  * ![nGrinder_Case1_2nd](image_19.png)
+
+#### B. Jaeger Trace 분석 (Spans 감소 확인)
+* **[개선 전]**: 252 Spans, 7.75s 지연
+  * ![Jaeger_Case1_Legacy](image_14.png)
+* **[1차 개선]**: 96 Spans, 3.05s 지연
+  * ![Jaeger_Case1_1st](image_17.png)
+* **[2차 개선]**: 52 Spans, 1.62s 지연
+  * ![Jaeger_Case1_2nd](image_20.png)
+
+#### C. Monitoring (CPU 사용량 현황)
+* **[개선 전]**: CPU Usage Peak 확인 (81.9%)
+  * ![Grafana_Case1_Legacy](image_12.png)
+* **[1차 개선]**: 지속적인 CPU 포화 상태 (Mean 77.1%)
+  * ![Grafana_Case1_1st](image_15.png)
+* **[2차 개선]**: TPS 증가에 따른 효율적 CPU 사용 (Mean 74.8%)
+  * ![Grafana_Case1_2nd](image_18.png)
 
 </details>
 
