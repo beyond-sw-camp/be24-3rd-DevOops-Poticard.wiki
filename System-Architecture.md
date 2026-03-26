@@ -1,11 +1,15 @@
+
+# ⚙️시스템 아키텍처
 <p align="center">
-    ![System-Architecture](https://github.com/user-attachments/assets/fd3923bd-b6b6-4bad-b375-97c380dfdcbd)
+  <img src="https://github.com/user-attachments/assets/e8fe1f66-9a0b-42b8-90d7-2bb562053163" width="60%">
 </p>
+</br>
+
 ---
 
 # 🏗️ System Architecture Overview
 
-본 프로젝트는 **OCI(Oracle Cloud Infrastructure)**를 기반으로 구축되었으며, 안정적인 서비스 제공과 모니터링 체계를 갖춘 **계층형 아키텍처(Layered Architecture)**를 지향합니다.
+본 프로젝트는 OCI(Oracle Cloud Infrastructure)를 기반으로 구축되었으며, 안정적인 서비스 제공과 모니터링 체계를 갖춘 계층형 아키텍처(Layered Architecture)**를 지향합니다.
 
 ---
 
@@ -17,9 +21,9 @@
 
 ---
 
-## 🚀 서비스 고도화 및 확장 로드맵 (Future Roadmap)
+## 🚀 서비스 고도화 및 확장 로드맵
 
-Poticard는 대규모 트래픽 상황에서도 중단 없는 서비스를 제공하고, 사용자에게 더 정교한 경험을 주기 위해 다음과 같은 기술적 확장을 단계적으로 준비하고 있습니다.
+Poticard는 대규모 트래픽 상황에서도 중단 없는 서비스를 제공하고, 사용자에게 더 정교한 경험을 주기 위해 다음과 같은 기술적 확장을 고민하고 있습니다.
 
 ---
 
