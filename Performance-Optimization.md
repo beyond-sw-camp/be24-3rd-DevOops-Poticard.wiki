@@ -1,10 +1,10 @@
-# 🚀 Performance Optimization Report
+# 🚀 성능 개선 / 부하 테스트
 
 본 페이지는 서비스의 가용성 및 응답 속도 향상을 위해 진행한 **부하 테스트 및 성능 개선 과정**을 기록합니다. 
 
 ---
 
-## 📊 Test Environment & Dataset
+## 📊 테스트 데이터 정보 & 환경
 테스트의 객관성을 위해 고정된 대용량 더미 데이터를 기반으로 진행하였습니다.
 
 * **Common Dataset**
