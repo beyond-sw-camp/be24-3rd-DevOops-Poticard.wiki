@@ -1,6 +1,6 @@
 # 💬 실시간 소통 및 알림 인프라 (Chatting & Notification)
 
-Poticard의 실시간 소통 인프라는 **WebSocket(STOMP)**을 통한 저지연 메시징과 **SSE/Web Push**를 활용한 고가용성 알림 시스템이 유기적으로 결합되어 있습니다.
+Poticard의 실시간 소통 인프라는 WebSocket(STOMP)을 통한 저지연 메시징과 **SSE/Web Push**를 활용한 고가용성 알림 시스템이 유기적으로 결합되어 있습니다.
 
 ---
 
