@@ -55,11 +55,11 @@
 
 #### B. Jaeger Trace 분석 (Spans 감소 확인)
 * **[개선 전]**: 252 Spans, 7.75s 지연
-  * ![Jaeger_Case1_Legacy](https://github.com/user-attachments/assets/bad7f345-b681-44d1-b2d6-692f97b70849)
+  * ![Jaeger_Case1_Legacy](https://github.com/user-attachments/assets/0995241e-d9c9-4677-952b-207223282c99)
 * **[1차 개선]**: 96 Spans, 3.05s 지연
-  * ![Jaeger_Case1_1st](https://github.com/user-attachments/assets/e7a42daa-e89e-449d-9acc-8b54ca031dbd)
+  * ![Jaeger_Case1_1st](https://github.com/user-attachments/assets/cf038b39-cb4e-4877-8d3f-f755357c0a6b)
 * **[2차 개선]**: 52 Spans, 1.62s 지연
-  * ![Jaeger_Case1_2nd](https://github.com/user-attachments/assets/37fe6e16-79f1-44da-9796-b4cc56130183)
+  * ![Jaeger_Case1_2nd](https://github.com/user-attachments/assets/8714cb47-afa4-49c0-b41e-23967bbc8b1a)
 
 #### C. Monitoring (CPU 사용량 현황)
 * **[개선 전]**: CPU Usage Peak 확인 (81.9%)
