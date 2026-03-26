@@ -33,7 +33,7 @@
 ---
 
 ### 3. 🚀 [성능 개선 및 트러블슈팅](https://github.com/beyond-sw-camp/be24-3rd-DevOops-Poticard/wiki/Performance-Optimization)
-> 대용량 트래픽 대비 부하 테스트 결과와 쿼리 최적화, 인프라 장애 복구 드릴 기록입니다.
+> 대용량 트래픽 대비 부하 테스트 결과와 쿼리 최적화, 인프라 장애 복구 기록입니다.
 
 
 <p align="center">
